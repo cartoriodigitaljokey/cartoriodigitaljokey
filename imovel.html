@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do Imóvel - Cartório Digital do Jockey</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .imovel-detalhes {
+      padding: 120px 0 80px;
+    }
+
+    .imovel-galeria {
+      margin-bottom: 40px;
+    }
+
+    .imovel-galeria img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .imovel-info {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .imovel-info h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    .imovel-info .preco {
+      font-size: 1.5rem;
+      color: #3498db;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .imovel-info .descricao {
+      margin-bottom: 30px;
+      line-height: 1.8;
+    }
+
+    .imovel-caracteristicas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .caracteristica {
+      text-align: center;
+      padding: 15px;
+      background-color: #f8f9fa;
+      border-radius: 8px;
+    }
+
+    .caracteristica i {
+      font-size: 1.5rem;
+      color: #3498db;
+      margin-bottom: 10px;
+    }
+
+    .btn-agendar {
+      display: inline-block;
+      background-color: #3498db;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .btn-agendar:hover {
+      background-color: #2980b9;
+    }
+
+    .voltar-link {
+      display: inline-block;
+      margin-top: 30px;
+      color: #3498db;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .voltar-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <div class="container">
+    <div class="logo">
+      <h1>ARTÓRIO<br>DIGITAL</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html#inicio">Início</a></li>
+        <li><a href="index.html#servicos">Serviços</a></li>
+        <li><a href="index.html#sobre">Sobre</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Detalhes do Imóvel -->
+<section class="imovel-detalhes">
+  <div class="container">
+    <a href="index.html#imoveis" class="voltar-link"><i class="fas fa-arrow-left"></i> Voltar para imóveis</a>
+
+    <div class="imovel-galeria">
+      <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" alt="Imóvel exemplo">
+    </div>
+
+    <div class="imovel-info">
+      <h2>Moderno Apartamento no Jockey</h2>
+      <p class="preco">R$ 450.000,00</p>
+
+      <p class="descricao">
+        Este encantador apartamento está localizado no coração do Jockey, oferecendo conveniência e conforto. Com 2 quartos (sendo 1 suíte), sala ampla, cozinha planejada e área de serviço, este imóvel é perfeito para quem busca praticidade e qualidade de vida.
+        <br><br>
+        O condomínio oferece diversas comodidades, incluindo piscina, área de churrasco, salão de festas e playground. Próximo a comércios, escolas e com fácil acesso às principais vias da cidade.
+      </p>
+
+      <div class="imovel-caracteristicas">
+        <div class="caracteristica">
+          <i class="fas fa-bed"></i>
+          <p>2 Quartos</p>
+        </div>
+        <div class="caracteristica">
+          <i class="fas fa-bath"></i>
+          <p>2 Banheiros</p>
+        </div>
+        <div class="caracteristica">
+          <i class="fas fa-ruler-combined"></i>
+          <p>75 m²</p>
+        </div>
+        <div class="caracteristica">
+          <i class="fas fa-car"></i>
+          <p>1 Vaga</p>
+        </div>
+      </div>
+
+      <button class="btn-agendar" id="agendar-visita">Agendar Visita</button>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <h2>ARTÓRIO<br>DIGITAL</h2>
+        <p>Modernidade, segurança e praticidade ao seu alcance.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Links Rápidos</h3>
+        <ul>
+          <li><a href="index.html#inicio">Início</a></li>
+          <li><a href="index.html#servicos">Serviços</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h3>Redes Sociais</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2023 Cartório Digital do Jockey. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Agendamento para página de imóvel
+  document.getElementById('agendar-visita').addEventListener('click', function() {
+    const imovel = "Moderno Apartamento no Jockey";
+    const texto = `Olá! Gostaria de agendar uma visita para o imóvel: ${imovel}`;
+    const textoCodificado = encodeURIComponent(texto);
+    const numeroWhatsApp = '5561996813392';
+
+    window.open(`https://wa.me/${numeroWhatsApp}?text=${textoCodificado}`, '_blank');
+  });
+</script>
+</body>
+</html>
